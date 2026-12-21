@@ -14,7 +14,7 @@
     "timeDay": 4585,
     "timeWeek": 4373,
     "timeMonth": 4048,
-    "timeYear": 1514,
+    "timeYear": 1516,
     "dailyMinutesDown": {
       "2025-12-22": 46,
       "2025-12-23": 18,
@@ -86,7 +86,7 @@
     "timeDay": 1995,
     "timeWeek": 2308,
     "timeMonth": 3813,
-    "timeYear": 1970,
+    "timeYear": 1974,
     "dailyMinutesDown": {
       "2025-12-22": 45,
       "2025-12-23": 18,
@@ -161,7 +161,7 @@
     "timeDay": 10034,
     "timeWeek": 10596,
     "timeMonth": 11256,
-    "timeYear": 6742,
+    "timeYear": 6754,
     "dailyMinutesDown": {
       "2025-12-22": 45,
       "2025-12-23": 17,
@@ -235,7 +235,7 @@
     "timeDay": 4308,
     "timeWeek": 5920,
     "timeMonth": 4295,
-    "timeYear": 2202,
+    "timeYear": 2206,
     "dailyMinutesDown": {
       "2025-12-22": 30,
       "2025-12-23": 17,
@@ -319,7 +319,7 @@
     "timeDay": 2010,
     "timeWeek": 4054,
     "timeMonth": 2383,
-    "timeYear": 1479,
+    "timeYear": 1481,
     "dailyMinutesDown": {
       "2025-12-22": 29,
       "2025-12-23": 17,
@@ -398,7 +398,7 @@
     "timeDay": 5449,
     "timeWeek": 8265,
     "timeMonth": 6114,
-    "timeYear": 3118,
+    "timeYear": 3124,
     "dailyMinutesDown": {
       "2025-12-22": 29,
       "2025-12-23": 17,
@@ -474,7 +474,7 @@
     "timeDay": 2357,
     "timeWeek": 1741,
     "timeMonth": 1450,
-    "timeYear": 1925,
+    "timeYear": 1928,
     "dailyMinutesDown": {
       "2025-12-22": 29,
       "2025-12-23": 16,
@@ -556,7 +556,7 @@
     "timeDay": 676,
     "timeWeek": 1083,
     "timeMonth": 1304,
-    "timeYear": 1836,
+    "timeYear": 1839,
     "dailyMinutesDown": {
       "2025-12-22": 29,
       "2025-12-23": 16,
@@ -635,7 +635,7 @@
     "timeDay": 4755,
     "timeWeek": 4525,
     "timeMonth": 3679,
-    "timeYear": 1904,
+    "timeYear": 1907,
     "dailyMinutesDown": {
       "2025-12-22": 28,
       "2025-12-23": 38,
@@ -701,15 +701,14 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.37%",
     "uptimeMonth": "99.40%",
-    "uptimeYear": "97.86%",
+    "uptimeYear": "97.89%",
     "time": 1726,
     "timeDay": 1007,
     "timeWeek": 2332,
     "timeMonth": 2000,
-    "timeYear": 1321,
+    "timeYear": 1324,
     "dailyMinutesDown": {
       "2025-12-22": 568,
-      "2025-12-21": 1440,
       "2025-12-23": 16,
       "2025-12-25": 21,
       "2026-01-04": 20,
@@ -780,7 +779,7 @@
     "timeDay": 14690,
     "timeWeek": 18215,
     "timeMonth": 15484,
-    "timeYear": 7775,
+    "timeYear": 7791,
     "dailyMinutesDown": {
       "2025-12-22": 28,
       "2025-12-23": 15,
@@ -843,15 +842,14 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.08%",
+    "uptimeYear": "98.12%",
     "time": 1456,
     "timeDay": 1024,
     "timeWeek": 2908,
     "timeMonth": 2652,
-    "timeYear": 1369,
+    "timeYear": 1372,
     "dailyMinutesDown": {
       "2025-12-22": 568,
-      "2025-12-21": 1440,
       "2025-12-23": 15,
       "2025-12-25": 21,
       "2026-01-04": 19,
@@ -914,7 +912,7 @@
     "timeDay": 2010,
     "timeWeek": 3916,
     "timeMonth": 3039,
-    "timeYear": 1348,
+    "timeYear": 1350,
     "dailyMinutesDown": {
       "2025-12-22": 28,
       "2025-12-23": 15,
@@ -980,7 +978,7 @@
     "timeDay": 680,
     "timeWeek": 1268,
     "timeMonth": 1557,
-    "timeYear": 2652,
+    "timeYear": 2654,
     "dailyMinutesDown": {
       "2025-12-22": 27,
       "2025-12-25": 21,
@@ -1048,7 +1046,7 @@
     "timeDay": 2265,
     "timeWeek": 1588,
     "timeMonth": 1687,
-    "timeYear": 1067,
+    "timeYear": 1069,
     "dailyMinutesDown": {
       "2025-12-22": 27,
       "2025-12-25": 21,
@@ -1112,7 +1110,7 @@
     "timeDay": 4649,
     "timeWeek": 2898,
     "timeMonth": 2652,
-    "timeYear": 1425,
+    "timeYear": 1429,
     "dailyMinutesDown": {
       "2025-12-22": 27,
       "2025-12-25": 21,
@@ -1198,17 +1196,17 @@
     "url": "https://mod.mcimirror.top/files/5106/178/jei-1.19.2-forge-11.6.0.1019.jar",
     "icon": "https://icons.duckduckgo.com/ip3/mod.mcimirror.top.ico",
     "slug": "mcim-curseforge-file-cdn",
-    "status": "up",
+    "status": "down",
     "uptime": "93.41%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.30%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "97.29%",
     "uptimeMonth": "99.38%",
     "uptimeYear": "90.60%",
-    "time": 5425,
-    "timeDay": 1538,
-    "timeWeek": 3148,
-    "timeMonth": 3001,
-    "timeYear": 5682,
+    "time": 5446,
+    "timeDay": 5928,
+    "timeWeek": 3865,
+    "timeMonth": 3223,
+    "timeYear": 5708,
     "dailyMinutesDown": {
       "2025-12-22": 27,
       "2025-12-25": 21,
@@ -1275,7 +1273,8 @@
       "2026-10-22": 1166,
       "2026-10-21": 1440,
       "2026-10-20": 748,
-      "2026-12-18": 273
+      "2026-12-18": 273,
+      "2026-12-21": 1
     }
   }
 ]
