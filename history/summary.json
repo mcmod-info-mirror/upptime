@@ -384,9 +384,9 @@
     "slug": "mcim-curseforge-files",
     "status": "down",
     "uptime": "98.37%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "97.03%",
+    "uptimeWeek": "99.58%",
+    "uptimeMonth": "99.90%",
     "uptimeYear": "98.03%",
     "time": 2769,
     "timeDay": 10234,
@@ -448,7 +448,7 @@
       "2026-10-22": 1164,
       "2026-10-21": 1440,
       "2026-10-20": 752,
-      "2026-12-29": 2
+      "2026-12-29": 43
     }
   },
   {
@@ -755,11 +755,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mod.mcimirror.top.ico",
     "slug": "mcim-modrinth-versions",
     "status": "down",
-    "uptime": "98.49%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.63%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "98.14%",
+    "uptime": "98.48%",
+    "uptimeDay": "97.06%",
+    "uptimeWeek": "99.23%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "98.13%",
     "time": 7049,
     "timeDay": 10366,
     "timeWeek": 15523,
@@ -813,7 +813,7 @@
       "2026-10-21": 1440,
       "2026-10-20": 751,
       "2026-12-27": 36,
-      "2026-12-29": 1
+      "2026-12-29": 42
     }
   },
   {
