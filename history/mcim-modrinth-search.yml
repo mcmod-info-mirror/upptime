@@ -1,7 +1,7 @@
 url: https://mod.mcimirror.top/modrinth/v2/search?offset=0&limit=10&index=relevance
-status: down
-code: 502
-responseTime: 2602
-lastUpdated: 2027-01-01T13:51:35.314Z
+status: up
+code: 200
+responseTime: 3105
+lastUpdated: 2027-01-01T21:02:36.331Z
 startTime: 2025-07-08T03:50:20.607Z
 generator: Upptime <https://github.com/upptime/upptime>
